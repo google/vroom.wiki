@@ -1,1 +1,1 @@
-Welcome to the vroom wiki!
+[[Tips and Tricks]] explains some strategies for getting the most out of vroom.
