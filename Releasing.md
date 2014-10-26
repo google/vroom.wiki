@@ -17,6 +17,7 @@ The best way to build proper debs is to use stdeb to build a dsc (Debian source 
 [global]
 command-packages: stdeb.command
 ```
+  * Install the latest version of stdeb for python3 with `pip3 install --user stdeb`.
   * From a vroom repository directory, run `python3 setup.py sdist_dsc`.
   * Set up pbuilder if you haven't already:
     * Run `sudo apt-get install pbuilder ubuntu-dev-tools`.
