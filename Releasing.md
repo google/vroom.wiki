@@ -11,7 +11,7 @@ To release a new version of vroom:
 # Building the deb package
 Vroom debs should be built for python3 targeting Ubuntu 12.04. These will work on newer versions of Ubuntu, but due to [astraw/stdeb#83](https://github.com/astraw/stdeb/pull/83) we need to build targeting the earliest version of Ubuntu we want to support, and Travis CI environments run Ubuntu 12.04.
 
-The best way to build proper debs is to use stdeb to build a dsc (Debian source package), and then use [pubuilder](https://wiki.ubuntu.com/PbuilderHowto) from any host version of Ubuntu to build packages for Ubuntu Precise (12.04):
+The best way to build proper debs is to use stdeb to build a dsc (Debian source package), and then use [pbuilder](https://wiki.ubuntu.com/PbuilderHowto) from any host version of Ubuntu to build packages for Ubuntu Precise (12.04):
   * Add the following into a ~/.pydistutils.cfg file:
 ```INI
 [global]
