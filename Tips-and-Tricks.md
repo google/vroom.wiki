@@ -61,7 +61,7 @@ What if you need to test the stdin passed to a command, or use it in subsequent 
 ### Maktaba Compatibility Gotcha
 Maktaba and vroom have a slight incompatibility you need to work around when using them together. `maktaba#syscall#` will always try to use `/bin/sh` for portability, and it will temporarily override if the `'shell'` setting is configured to anything else. Vroom overrides the `'shell'` setting so it can fake out system calls and inject dummy implementations. To make maktaba respect vroom's override, you need to execute
 ```vim
-call maktaba#syscall#SetUsableShellRegex('\v<shell\.vroomfaker$')
+  :call maktaba#syscall#SetUsableShellRegex('\v<shell\.vroomfaker$')
 ```
 in any vroom file that will trigger `maktaba#syscall#`.
 
