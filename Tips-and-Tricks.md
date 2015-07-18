@@ -49,7 +49,7 @@ Finally, what if stdout needs to depend on other state outside of the command in
 
 ### Accessing Stdin
 What if you need to test the stdin passed to a command, or use it in subsequent vroom logic? Usually you will want to use environment variables, the `(command)` control, and temporary files:
-```
+```vim
   :let $VROOM_TEMPFILE = tempname()
   :call system('cat > /dev/null', 'King Midas has the ears of an ass!')
   ! cat > /dev/null
